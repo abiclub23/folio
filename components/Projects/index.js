@@ -72,6 +72,16 @@ export default function Projects() {
           </Link>
           <p className="text-sm text-ink-muted">Bring the ship home like Flight 15: belly-flop, flip, and ease into the chopsticks.</p>
         </div>
+
+        <div className="block">
+          <Link
+            href="/projects/space-invaders"
+            className="hover:text-custom-green hover:italic"
+          >
+            <h2 className="text-xl font-semibold">Claude Invaders</h2>
+          </Link>
+          <p className="text-sm text-gray-500">Space Invaders, but the aliens are Claude Code bots. They think, dodge, and drop code on you.</p>
+        </div>
       </div>
     </div>
   )
