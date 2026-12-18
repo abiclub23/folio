@@ -2,7 +2,7 @@
 category: Things I Like
 title: 2026
 date: 2026-01-10
-lastModified: 2026-11-16
+lastModified: 2026-12-16
 ---
 
 # Things I Like – 2026
@@ -31,4 +31,7 @@ lastModified: 2026-11-16
 22. SF pier
 23. Great Wolf Lodge
 24. Beautiful fall colors
-
+25. Birthday cruise
+26. First snorkel with kiddo in beautiful Cabo
+27. Golf cart around Catalina
+28. New desk
