@@ -31,7 +31,6 @@ lastModified: 2026-12-16
 22. SF pier
 23. Great Wolf Lodge
 24. Beautiful fall colors
-
 25. Birthday cruise
 26. First snorkel with kiddo in beautiful Cabo
 27. Golf cart around Catalina
